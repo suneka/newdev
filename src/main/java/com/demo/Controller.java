@@ -13,4 +13,8 @@ public class Controller {
 	public String name() {
 		return ("Suneka");
 	}
+	@GetMapping("/word")
+	public String word() {
+		return ("Hello Word");
+	}
 }
